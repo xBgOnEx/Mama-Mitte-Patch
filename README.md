@@ -1,4 +1,4 @@
-# Mama Mitte (Patch)
+# Mama Mitte (Fixed)
 Software that comes with an exclusive WonderSwan Crystal, bundled with a Scale to track the health of a pregnant woman and her child.
 
 Patch Eeprom+SwanID+Bascule Skip for emulators.
@@ -18,7 +18,11 @@ CRC: 867A8A3F
     Buscar:    EB 04 E4 CA A8 80 74 FA
     Reemplazar: EB 06 E4 CA A8 80 74 FA
 
-## Versión 2 (Original)
+## Version 1 (Original) REV D
+   ![Title screen](images/title-revd.png)
+
+
+## Version 2 (Original)
 CRC: F366172E
 * **Bypass 1 (EEPROM 0x1234):**
   - Offset físico: 40224->40228
@@ -32,3 +36,6 @@ CRC: F366172E
   - Reemplazo masivo:(19 ocurrencias)
     Buscar:    EB 04 E4 CA A8 80 74 FA
     Reemplazar: EB 06 E4 CA A8 80 74 FA
+
+## Version 2 (Original)
+   ![Title screen](images/title.png)
